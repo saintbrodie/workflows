@@ -1,6 +1,6 @@
 # ComfyUI workflows
 
-Model downloads and custom-node requirements for the **22 workflow JSON files in the repository root**. Files in `archive/` and the external Stability Matrix workflow folder are excluded. Audited on November 13, 2026, including nodes inside subgraphs.
+Setup and model references for the **34 active workflows** in the repository root. The index reflects the current exports. Check the saved loaders and Quick Start notes for the settings and requirements of individual workflows.
 
 ## Setup
 
@@ -42,26 +42,38 @@ SAM3.1, FLUX.2 Klein, Bernini/Wan, Ideogram4, Krea2, LTX 2.5, MiniMax H3, Qwen I
 | --- | --- | --- |
 | [Background Removal (SAM3).json](<../Background%20Removal%20%28SAM3%29.json>) | [SAM3.1](#sam31) | None |
 | [Bernini Video Editing.json](<../Bernini%20Video%20Editing.json>) | [Bernini](#bernini) | VideoHelperSuite |
+| [Frame Interpolation.json](../Frame%20Interpolation.json) | RTX frame interpolation | NVIDIA RTX Nodes, VideoHelperSuite |
 | [Ideogram4 Playground.json](<../Ideogram4%20Playground.json>) | [Ideogram4 + shared upscaler](#ideogram4) | KJNodes, rgthree, Ollama, SeedVR2 Video Upscaler |
+| [Image Edit Arena.json](../Image%20Edit%20Arena.json) | Multi-model image editing | KJNodes, rgthree, Krea2 Edit |
+| [InfiniteTalk Lip Sync.json](../InfiniteTalk%20Lip%20Sync.json) | InfiniteTalk | WanVideoWrapper, KJNodes, MelBandRoFormer |
 | [Klein Dataset Maker.json](<../Klein%20Dataset%20Maker.json>) | [Klein](#flux2-klein) | Comfyroll |
 | [Klein Edit.json](<../Klein%20Edit.json>) | [Klein + Z-Image refiner](#flux2-klein) | rgthree, Ollama |
 | [Klein Face Maker.json](<../Klein%20Face%20Maker.json>) | [Klein + SAM3.1](#flux2-klein) | KJNodes, Easy Use, rgthree |
 | [Klein Headswap.json](<../Klein%20Headswap.json>) | [Klein + Z-Image refiner](#flux2-klein) | rgthree, Ollama |
+| [Klein Inpaint.json](../Klein%20Inpaint.json) | [FLUX.2 Klein](#flux2-klein) | rgthree |
+| [Krea 2 Character Creator V2.json](../Krea%202%20Character%20Creator%20V2.json) | [Krea2](#krea2) | See Quick Start |
+| [Krea2 Character Creator.json](../Krea2%20Character%20Creator.json) | [Krea2](#krea2) and [FLUX.2 Klein](#flux2-klein) | Ollama, rgthree, RES4LYF |
 | [Krea2 Turbo.json](<../Krea2%20Turbo.json>) | [Krea2 + shared upscaler](#krea2) | Ollama |
 | [LTX Video 2.5 FLF2V.json](<../LTX%20Video%202.5%20FLF2V.json>) | [LTX 2.5](#ltx-25) | None |
 | [LTX Video 2.5 I2V.json](<../LTX%20Video%202.5%20I2V.json>) | [LTX 2.5](#ltx-25) | None |
 | [LTX Video 2.5 T2V.json](<../LTX%20Video%202.5%20T2V.json>) | [LTX 2.5](#ltx-25) | None |
 | [Minimax H3 CharacterSheet 6p.json](<../Minimax%20H3%20CharacterSheet%206p.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, rgthree |
-| [Minimax H3 i2v.json](<../Minimax%20H3%20i2v.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, rgthree, Ollama, Spectrum |
-| [Minimax H3 r2v.json](<../Minimax%20H3%20r2v.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, Ollama |
-| [Minimax H3 t2v.json](<../Minimax%20H3%20t2v.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, rgthree, Ollama, Spectrum |
-| [Minimax_H3_r2v.json](<../Minimax_H3_r2v.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, Ollama |
-| [MiniMax_H3_Ref2V_v4_AutoRoles.json](<../MiniMax_H3_Ref2V_v4_AutoRoles.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, Ollama |
+| [Minimax H3 i2v.json](<../Minimax%20H3%20I2V.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, rgthree, Ollama |
+| [Minimax H3 r2v.json](<../Minimax%20H3%20R2V.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, Ollama |
+| [Minimax H3 t2v.json](<../Minimax%20H3%20T2V.json>) | [MiniMax H3](#minimax-h3) | KJNodes, RTX Nodes, rgthree, Ollama, Spectrum |
+| [Opal Hammer Detection.json](../Opal%20Hammer%20Detection.json) | Opal Hammer detection | Opal Hammer |
+| [Opal Hammer Processing.json](../Opal%20Hammer%20Processing.json) | Opal Hammer processing | Opal Hammer |
+| [Phone Post Processing.json](../Phone%20Post%20Processing.json) | Phone-camera image effects | rgthree |
+| [Qwen Image 2.1 ControlNet.json](../Qwen%20Image%202.1%20ControlNet.json) | [Qwen Image 2.1](#qwen-image-21) | ComfyUI ControlNet Auxiliary Preprocessors |
 | [Qwen Image 2.1 Edit.json](<../Qwen%20Image%202.1%20Edit.json>) | [Qwen Image 2.1](#qwen-image-21) | None |
+| [Qwen Image 2.1 Inpaint.json](../Qwen%20Image%202.1%20Inpaint.json) | [Qwen Image 2.1](#qwen-image-21) | rgthree |
 | [Qwen Image 2.1 Multi Angle.json](<../Qwen%20Image%202.1%20Multi%20Angle.json>) | [Qwen Image 2.1](#qwen-image-21) | Easy Use |
+| [RelayVSR Video x4 Upscale and Interpolation.json](../RelayVSR%20Video%20x4%20Upscale%20and%20Interpolation.json) | RelayVSR 4× and RTX frame interpolation | NVIDIA RTX Nodes, VideoHelperSuite |
+| [RTX Video Upscale.json](../RTX%20Video%20Upscale.json) | NVIDIA RTX Video Super Resolution | NVIDIA RTX Nodes |
 | [SeedVR2 Image Upscale.json](<../SeedVR2%20Image%20Upscale.json>) | [Native SeedVR2](#native-seedvr2) | rgthree |
 | [SeedVR2 Video Upscale.json](<../SeedVR2%20Video%20Upscale.json>) | [Native SeedVR2](#native-seedvr2) | None |
 | [Song Gen v1.json](<../Song%20Gen%20v1.json>) | [ACE-Step](#ace-step--song-gen) | Comfyroll, Ollama |
+| [Video Information.json](../Video%20Information.json) | Video metadata | None |
 
 ## SAM3.1
 
@@ -161,24 +173,23 @@ The old Gemma-3 model-directory and vocoder filenames in metadata/notes are not 
 
 ## MiniMax H3
 
-Shared model family for all six MiniMax workflows. Saved selections use the INT8 text encoder and INT8 video VAE, even where old notes suggest NVFP4 / FP16 versions.
+Shared model family for the four MiniMax workflows. Saved selections use the INT8 text encoder and INT8 video VAE, even where old notes suggest NVFP4 / FP16 versions.
 
 | Folder under `models/` | Model / download | Used by / notes |
 | --- | --- | --- |
 | `diffusion_models/` | [minimax_h3_fl2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors) | i2v and t2v |
 | `diffusion_models/` | [minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors) | CharacterSheet and all reference-to-video variants |
-| `text_encoders/` | [qwen3vl_32b_minimax_h3_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors) | All six |
-| `vae/` | [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors) | All six |
-| `vae/` | [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) | All six |
+| `text_encoders/` | [qwen3vl_32b_minimax_h3_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors) | All four |
+| `vae/` | [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors) | All four |
+| `vae/` | [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) | All four |
 | `vae_approx/` | [taeh3.safetensors](https://github.com/madebyollin/taehv/raw/main/safetensors/taeh3.safetensors) | Temporal tiny VAE from madebyollin; matches the local file hash; all except CharacterSheet |
-| `loras/` | [minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16.safetensors](https://huggingface.co/Kijai/MiniMax-H3_comfy/resolve/main/loras/minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16.safetensors) | CharacterSheet; exposed 8-step choice in i2v/t2v |
-| `loras/` | [minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy_resized_avg_rank_21_bf16.safetensors](https://huggingface.co/Kijai/MiniMax-H3_comfy/resolve/main/loras/minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy_resized_avg_rank_21_bf16.safetensors) | Internal 4-step branch in i2v/t2v; one copy is bypassed |
-| `loras/` | [minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors](https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors) | Minimax H3 r2v and MiniMax_H3_Ref2V_v4_AutoRoles |
-| `loras/` | [minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16.safetensors](https://huggingface.co/Kijai/MiniMax-H3_comfy/resolve/main/loras/minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16.safetensors) | Minimax_H3_r2v (underscore filename) |
+| `loras/` | [minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16.safetensors](https://huggingface.co/Kijai/MiniMax-H3_comfy/resolve/main/loras/minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16.safetensors) | CharacterSheet |
+| `loras/` | [minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy_resized_avg_rank_21_bf16.safetensors](https://huggingface.co/Kijai/MiniMax-H3_comfy/resolve/main/loras/minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy_resized_avg_rank_21_bf16.safetensors) | T2V 4-step branch |
+| `loras/` | [minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors](https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors) | MiniMax H3 R2V |
 
-**Check the sampling preset:** CharacterSheet saves a FL2V acceleration LoRA alongside a Ref2VA base, and i2v/t2v expose an 8-step LoRA while their nested definitions retain a 4-step choice. The table records these selections rather than claiming every combination is validated. Match the LoRA to the base model and intended step count when choosing a branch.
+**Check the sampling preset:** CharacterSheet saves a FL2V acceleration LoRA alongside a Ref2VA base. I2V, R2V, and T2V also contain a loader selecting `pika_h3_flex_fl2va_v1_bf16.safetensors`. The table records these selections rather than claiming every combination is validated. Match the LoRA to the base model and intended step count when choosing a branch.
 
-All six include NVIDIA RTX upscaling; all except CharacterSheet also include Ollama and SageAttention. Only i2v/t2v reference Spectrum. The tiny VAE is for previews and does not replace either full VAE. The local temporal `taeh3.safetensors` has SHA-256 `4fd022bfcab08772fe0536b17ea1a3bbb5625be11e397868d1c5d891863d4c13`; Kijai also publishes a different 2D decoder under the same filename, so use the linked temporal file to reproduce this setup.
+All four include NVIDIA RTX upscaling; all except CharacterSheet also include Ollama and SageAttention. T2V references Spectrum. The tiny VAE is for previews and does not replace either full VAE. The local temporal `taeh3.safetensors` has SHA-256 `4fd022bfcab08772fe0536b17ea1a3bbb5625be11e397868d1c5d891863d4c13`; Kijai also publishes a different 2D decoder under the same filename, so use the linked temporal file to reproduce this setup.
 
 ## Qwen Image 2.1
 
@@ -242,6 +253,13 @@ ollama pull huihui_ai/qwen3.6-abliterated:35b
 ```
 
 Start Ollama before queueing any graph that uses its nodes. Ensure the connectivity node points to the host where Ollama actually runs.
+
+## Video tools and phone effects
+
+- **Frame Interpolation** and **RelayVSR Video x4 Upscale and Interpolation** use NVIDIA RTX Frame Generation and VideoHelperSuite. Choose **Target FPS** and read the output’s actual frame rate. Unsupported conversions can fall back to the input rate.
+- **RelayVSR** selects `relayvsr_x4_int8_convrot.safetensors` and `relayvsr_flash_vae_x4_fp32.safetensors`. Keep the model and VAE at the same scale. **Trim Video** is bypassed in the saved workflow.
+- **Phone Post Processing** uses ComfyUI’s GLSL Shader node for its image effects and rgthree for the before/after comparison. Start with the saved strengths and use the two strength guides for adjustments.
+
 
 ## Before the first run
 
